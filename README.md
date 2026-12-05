@@ -1,63 +1,82 @@
-\<h1 align="center">Regina Adikwu\</h1>
+# Regina Adikwu
 
-\<h3 align="center">Aspiring Software Developer | Python | Go | AI Engineering\</h3>
+### Backend Developer | Python & Go Programmer | AI-Native Engineering Enthusiast
 
-\<p align="center">   Software developer in training, focused on building practical applications and developing strong programming fundamentals. \</p>
+I am a developer focused on Python and Go programming, with a growing interest in backend engineering and AI-Native Engineering.
 
----
+I am currently participating in the Learn2Earn Technology Fellowship, where I am strengthening my programming fundamentals and learning web development.
+
+I enjoy building practical projects, solving problems through code, and continuously improving my software development skills.
 
 ## About Me
 
-I am an aspiring software developer with an interest in Python, Go, and Artificial Intelligence.
-
-I enjoy solving problems, building useful applications, and continuously improving my technical skills through hands-on projects.
-
-- Currently learning Python, Go, and AI Engineering
-- Developing CalcMaster, an all-in-one calculator application
-- Interested in software development and intelligent systems
-- Focused on writing clean, maintainable, and practical code
-- Based in Nigeria
+- Focused on Python and Go programming
+- Interested in backend development and API design
+- Currently participating in the Learn2Earn Technology Fellowship
+- Building practical software projects
+- Exploring AI-Native Engineering
+- Working toward becoming a skilled backend developer
 
 ## Technical Skills
 
-**Languages**
-
+**Programming Languages**
 - Python
 - Go
-- JavaScript
-- HTML
-- CSS
 
-**Frameworks and Tools**
-
+**Backend Development**
 - Flask
+- API Development
+- Application Logic
+
+**Databases**
 - SQLite
+
+**Development Tools**
 - Git
 - GitHub
-- Linux
 
-## Featured Project
+**Supporting Skills**
+- Web Development
+- Software Testing
+- Debugging
+
+## Featured Projects
 
 ### CalcMaster
 
-An all-in-one calculator application built with Python, designed to provide reliable mathematical calculations through a web-based interface.
+A calculator web application built with Python and Flask.
 
-Key features:
-
-- Scientific calculations
+Features:
+- Calculator functionality
+- Backend API routes
+- SQLite database integration
 - Calculation history
 - Saved calculations
-- Web interface
-- SQLite database integration
+- Automated testing
 
-Repository: [reginaadikwu/CalcMaster](https://github.com/reginaadikwu/CalcMaster)
+Repository: [CalcMaster](https://github.com/reginaadikwu/CalcMaster)
 
-## Current Focus
+### Mystery Island: The Lost Lighthouse
 
-My current focus is strengthening my software development skills, building real-world projects, and progressing toward a career in AI Engineering.
+An interactive Python adventure game where players explore locations, manage energy, collect items, and complete objectives.
 
-I believe in continuous learning, practical experience, and creating software that solves meaningful problems.
+The project was also extended into a mobile-friendly Progressive Web App.
 
-## Connect
+Live Demo: [Mystery Island](https://mystery-island.onrender.com/)
 
-GitHub: [@reginaadikwu](https://github.com/reginaadikwu)
+## Currently Learning
+
+- Backend software development
+- Python and Go programming
+- Web development
+- AI-Native Engineering concepts
+- Writing better tests and maintainable code
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/regina-adikwu-60668843b)
+- [GitHub](https://github.com/reginaadikwu)
+
+---
+
+*Learning continuously. Building practically. Growing as a developer.*
